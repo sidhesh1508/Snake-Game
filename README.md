@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Snake Game with BFS Pathfinding
 ![Snake game demo](Docs/snakegame.gif)
 

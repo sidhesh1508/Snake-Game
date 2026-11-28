@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Snake Game with BFS Pathfinding
 ![Snake game demo](Docs/snakegame.gif)
 
@@ -38,3 +39,9 @@ Open `project1.vcxproj` in Visual Studio. If Raylib is installed in a different 
 - `Snake.h` — declares the Snake class and game data
 - `Snake.cpp` — contains the game logic, drawing, and BFS pathfinding
 - `project1.vcxproj` — Visual Studio project file
+=======
+!\[Snake game demo](Docs/memorygame.gif)
+
+
+
+>>>>>>> 152bf2f (Add snake gameplay GIF to README)

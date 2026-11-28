@@ -1,5 +1,5 @@
 # Snake Game with BFS Pathfinding
-![Snake game demo](Docs/memorygame.gif)
+![Snake game demo](Docs/snakegame.gif)
 
 A grid-based Snake game written in C++ using Raylib. The player can control the snake manually or turn on automatic movement, which uses Breadth-First Search (BFS) to find a route to the fruit.
 
